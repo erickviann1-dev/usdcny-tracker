@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28 01:47:41",
-  "generated_at_utc": "2026-11-28 01:47:41 UTC",
-  "generated_at_et": "2026-11-27 20:47 EST",
+  "generated_at": "2026-11-28 21:26:55",
+  "generated_at_utc": "2026-11-28 21:26:55 UTC",
+  "generated_at_et": "2026-11-28 16:26 EST",
   "snapshot": {
     "date": "2026-11-27",
     "usdcny": "6.66",
@@ -91,7 +91,7 @@
       "name_en": "DXY day-over-day move",
       "name_zh": "DXY 日内变动",
       "status": "pass",
-      "detail": "|Δ DXY| = 0.332% (alarm if > 5%)"
+      "detail": "|Δ DXY| = 0.328% (alarm if > 5%)"
     },
     {
       "name_en": "US 2Y in plausible range",
@@ -27269,8 +27269,8 @@
       "usdcny": 6.664000034332275,
       "usdcnh": 6.6551,
       "onoffshore_gap": -0.008900034332275375,
-      "dxy": 104.01399993896484,
-      "dxy_ret": 0.0033182384112608876,
+      "dxy": 104.01000213623047,
+      "dxy_ret": 0.00327967563702547,
       "raw_carry": null,
       "carry_ma20": null,
       "carry_ma60": null,

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02 12:45:55",
-  "generated_at_utc": "2026-12-02 12:45:55 UTC",
-  "generated_at_et": "2026-12-02 07:45 EST",
+  "generated_at": "2026-12-02 15:00:03",
+  "generated_at_utc": "2026-12-02 15:00:03 UTC",
+  "generated_at_et": "2026-12-02 10:00 EST",
   "snapshot": {
     "date": "2026-12-02",
     "usdcny": "6.66",
@@ -71,13 +71,13 @@
         [
           "Onshore / Offshore basis",
           "在岸 / 离岸价差",
-          "-0.0012",
+          "-0.0025",
           "neutral"
         ]
       ],
       "reading_en": "None of the three defence levers is active. PBOC is letting market dynamics run; the current spot level appears to be inside the policy tolerance band.",
       "reading_zh": "三条防御工具都没有出手。央行让市场自己跑，当前汇率水平在政策容忍区间之内。",
-      "bias_pctile": 90.25974025974025
+      "bias_pctile": 90.9090909090909
     }
   },
   "cross_checks": [
@@ -27371,8 +27371,8 @@
       "cn_2y": null,
       "yield_spread": null,
       "usdcny": 6.664000034332275,
-      "usdcnh": 6.662829875946045,
-      "onoffshore_gap": -0.0011701583862304688,
+      "usdcnh": 6.661479949951172,
+      "onoffshore_gap": -0.0025200843811035156,
       "dxy": 104.72000122070312,
       "dxy_ret": 0.0,
       "raw_carry": null,
@@ -27401,14 +27401,14 @@
       "mispricing_score": 50.0,
       "alpha_cny_dxy": null,
       "expected_fix": null,
-      "fixing_bias": 0.0011701583862304688,
-      "fixing_bias_raw": 0.0011701583862304688,
-      "bias_20d_mean": -0.10298652648925781,
-      "bias_60d_mean": -0.0907922347386678,
-      "defense_intensity": 0.10591167449951173,
-      "policy_score": 90.9090909090909,
-      "composite_score": 64.31818181818181,
-      "composite_score_smooth": 39.83322372071234
+      "fixing_bias": 0.0025200843811035156,
+      "fixing_bias_raw": 0.0025200843811035156,
+      "bias_20d_mean": -0.10291903018951416,
+      "bias_60d_mean": -0.09076973597208658,
+      "defense_intensity": 0.10590829968452456,
+      "policy_score": 91.55844155844156,
+      "composite_score": 64.54545454545455,
+      "composite_score_smooth": 39.87867826616689
     }
   ],
   "methodology": {

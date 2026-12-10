@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10 07:29:16",
-  "generated_at_utc": "2026-12-10 07:29:16 UTC",
-  "generated_at_et": "2026-12-10 02:29 EST",
+  "generated_at": "2026-12-10 08:06:31",
+  "generated_at_utc": "2026-12-10 08:06:31 UTC",
+  "generated_at_et": "2026-12-10 03:06 EST",
   "snapshot": {
     "date": "2026-12-10",
     "usdcny": "6.67",
@@ -71,7 +71,7 @@
         [
           "Onshore / Offshore basis",
           "在岸 / 离岸价差",
-          "-0.0036",
+          "-0.0032",
           "neutral"
         ]
       ],
@@ -27371,8 +27371,8 @@
       "cn_2y": null,
       "yield_spread": null,
       "usdcny": 6.674300193786621,
-      "usdcnh": 6.670750141143799,
-      "onoffshore_gap": -0.0035500526428222656,
+      "usdcnh": 6.671140193939209,
+      "onoffshore_gap": -0.0031599998474121094,
       "dxy": 104.6500015258789,
       "dxy_ret": 0.0,
       "raw_carry": null,
@@ -27401,11 +27401,11 @@
       "mispricing_score": 50.0,
       "alpha_cny_dxy": null,
       "expected_fix": null,
-      "fixing_bias": 0.0035500526428222656,
-      "fixing_bias_raw": 0.0035500526428222656,
-      "bias_20d_mean": -0.10566751956939698,
-      "bias_60d_mean": -0.09501256148020426,
-      "defense_intensity": 0.10877793669700622,
+      "fixing_bias": 0.0031599998474121094,
+      "fixing_bias_raw": 0.0031599998474121094,
+      "bias_20d_mean": -0.10568702220916748,
+      "bias_60d_mean": -0.09501906236012776,
+      "defense_intensity": 0.10877891182899475,
       "policy_score": 91.875,
       "composite_score": 64.65625,
       "composite_score_smooth": 41.92059664783919

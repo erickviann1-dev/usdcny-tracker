@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14 04:42:05",
-  "generated_at_utc": "2026-12-14 04:42:05 UTC",
-  "generated_at_et": "2026-12-13 23:42 EST",
+  "generated_at": "2026-12-14 05:22:33",
+  "generated_at_utc": "2026-12-14 05:22:33 UTC",
+  "generated_at_et": "2026-12-14 00:22 EST",
   "snapshot": {
     "date": "2026-12-14",
     "usdcny": "6.68",
@@ -9,7 +9,7 @@
     "pboc_fix": "N/A",
     "us_2y": "2.37",
     "cn_2y": "N/A",
-    "dxy": "105.46",
+    "dxy": "105.51",
     "raw_carry": "N/A",
     "carry_pct_rank": "N/A",
     "carry_pct_rank_2y": "N/A",
@@ -71,7 +71,7 @@
         [
           "Onshore / Offshore basis",
           "在岸 / 离岸价差",
-          "+0.0071",
+          "+0.0070",
           "weaken"
         ]
       ],
@@ -91,7 +91,7 @@
       "name_en": "DXY day-over-day move",
       "name_zh": "DXY 日内变动",
       "status": "pass",
-      "detail": "|Δ DXY| = 0.047% (alarm if > 5%)"
+      "detail": "|Δ DXY| = 0.000% (alarm if > 5%)"
     },
     {
       "name_en": "US 2Y in plausible range",
@@ -27267,10 +27267,10 @@
       "cn_2y": null,
       "yield_spread": null,
       "usdcny": 6.678100109100342,
-      "usdcnh": 6.6852,
-      "onoffshore_gap": 0.007099890899658234,
-      "dxy": 105.45999908447266,
-      "dxy_ret": -0.0004739176452034366,
+      "usdcnh": 6.6851,
+      "onoffshore_gap": 0.0069998908996584674,
+      "dxy": 105.51000213623047,
+      "dxy_ret": 0.0,
       "raw_carry": null,
       "carry_ma20": null,
       "carry_ma60": null,
@@ -27297,11 +27297,11 @@
       "mispricing_score": 50.0,
       "alpha_cny_dxy": null,
       "expected_fix": null,
-      "fixing_bias": -0.007099890899658234,
-      "fixing_bias_raw": -0.007099890899658234,
-      "bias_20d_mean": -0.0023599332427979734,
-      "bias_60d_mean": 0.00016335727691649816,
-      "defense_intensity": 0.00022946833229064764,
+      "fixing_bias": -0.0069998908996584674,
+      "fixing_bias_raw": -0.0069998908996584674,
+      "bias_20d_mean": -0.0023549332427979853,
+      "bias_60d_mean": 0.00016502394358316094,
+      "defense_intensity": 0.00022921833229064826,
       "policy_score": 21.428571428571427,
       "composite_score": 40.0,
       "composite_score_smooth": 40.80555555555556

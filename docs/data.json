@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15 11:46:05",
-  "generated_at_utc": "2026-12-15 11:46:05 UTC",
-  "generated_at_et": "2026-12-15 06:46 EST",
+  "generated_at": "2026-12-15 13:47:56",
+  "generated_at_utc": "2026-12-15 13:47:56 UTC",
+  "generated_at_et": "2026-12-15 08:47 EST",
   "snapshot": {
     "date": "2026-12-15",
     "usdcny": "6.68",
@@ -35,8 +35,8 @@
     "reg_residual_z": "N/A",
     "alpha_cny_dxy": "N/A",
     "expected_fix": "N/A",
-    "fixing_bias": "-0.02",
-    "fixing_bias_raw": "-0.02",
+    "fixing_bias": "-0.03",
+    "fixing_bias_raw": "-0.03",
     "bias_20d_mean": "-0.11",
     "defense_intensity": "0.11",
     "composite_score": "43"
@@ -58,7 +58,7 @@
         [
           "Fixing bias (DXY-adj.)",
           "中间价偏离 (剔除 DXY)",
-          "-200 pips",
+          "-300 pips",
           "defend"
         ],
         [
@@ -71,13 +71,13 @@
         [
           "Onshore / Offshore basis",
           "在岸 / 离岸价差",
-          "+0.0232",
+          "+0.0264",
           "weaken"
         ]
       ],
       "reading_en": "None of the three defence levers is active. PBOC is letting market dynamics run; the current spot level appears to be inside the policy tolerance band.",
       "reading_zh": "三条防御工具都没有出手。央行让市场自己跑，当前汇率水平在政策容忍区间之内。",
-      "bias_pctile": 68.09815950920245
+      "bias_pctile": 66.87116564417178
     }
   },
   "cross_checks": [
@@ -27319,8 +27319,8 @@
       "cn_2y": null,
       "yield_spread": null,
       "usdcny": 6.678100109100342,
-      "usdcnh": 6.70127010345459,
-      "onoffshore_gap": 0.023169994354248047,
+      "usdcnh": 6.704470157623291,
+      "onoffshore_gap": 0.02637004852294922,
       "dxy": 105.91999816894531,
       "dxy_ret": 0.0,
       "raw_carry": null,
@@ -27349,14 +27349,14 @@
       "mispricing_score": 50.0,
       "alpha_cny_dxy": null,
       "expected_fix": null,
-      "fixing_bias": -0.023169994354248047,
-      "fixing_bias_raw": -0.023169994354248047,
-      "bias_20d_mean": -0.10577850341796875,
-      "bias_60d_mean": -0.09662622610727946,
-      "defense_intensity": 0.10948422074317932,
-      "policy_score": 68.71165644171779,
-      "composite_score": 56.54907975460122,
-      "composite_score_smooth": 43.084361533212956
+      "fixing_bias": -0.02637004852294922,
+      "fixing_bias_raw": -0.02637004852294922,
+      "bias_20d_mean": -0.1059385061264038,
+      "bias_60d_mean": -0.09667956034342448,
+      "defense_intensity": 0.10949222087860107,
+      "policy_score": 67.48466257668711,
+      "composite_score": 56.11963190184049,
+      "composite_score_smooth": 42.998471962660815
     }
   ],
   "methodology": {

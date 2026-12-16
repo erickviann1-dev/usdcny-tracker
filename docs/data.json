@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16 06:49:56",
-  "generated_at_utc": "2026-12-16 06:49:56 UTC",
-  "generated_at_et": "2026-12-16 01:49 EST",
+  "generated_at": "2026-12-16 07:14:12",
+  "generated_at_utc": "2026-12-16 07:14:12 UTC",
+  "generated_at_et": "2026-12-16 02:14 EST",
   "snapshot": {
     "date": "2026-12-16",
     "usdcny": "6.68",
@@ -35,8 +35,8 @@
     "reg_residual_z": "N/A",
     "alpha_cny_dxy": "N/A",
     "expected_fix": "N/A",
-    "fixing_bias": "-0.04",
-    "fixing_bias_raw": "-0.04",
+    "fixing_bias": "-0.03",
+    "fixing_bias_raw": "-0.03",
     "bias_20d_mean": "-0.01",
     "defense_intensity": "0.00",
     "composite_score": "36"
@@ -58,7 +58,7 @@
         [
           "Fixing bias (DXY-adj.)",
           "中间价偏离 (剔除 DXY)",
-          "-400 pips",
+          "-300 pips",
           "defend"
         ],
         [
@@ -71,7 +71,7 @@
         [
           "Onshore / Offshore basis",
           "在岸 / 离岸价差",
-          "+0.0352",
+          "+0.0345",
           "weaken"
         ]
       ],
@@ -27371,8 +27371,8 @@
       "cn_2y": null,
       "yield_spread": null,
       "usdcny": 6.678100109100342,
-      "usdcnh": 6.7133,
-      "onoffshore_gap": 0.03519989089965847,
+      "usdcnh": 6.7126,
+      "onoffshore_gap": 0.034499890899658325,
       "dxy": 105.91999816894531,
       "dxy_ret": 0.0,
       "raw_carry": null,
@@ -27401,11 +27401,11 @@
       "mispricing_score": 50.0,
       "alpha_cny_dxy": null,
       "expected_fix": null,
-      "fixing_bias": -0.03519989089965847,
-      "fixing_bias_raw": -0.03519989089965847,
-      "bias_20d_mean": -0.005904925308227682,
-      "bias_60d_mean": -0.0008699777857462602,
-      "defense_intensity": 0.0010584580173492665,
+      "fixing_bias": -0.034499890899658325,
+      "fixing_bias_raw": -0.034499890899658325,
+      "bias_20d_mean": -0.005869925308227675,
+      "bias_60d_mean": -0.0008583111190795911,
+      "defense_intensity": 0.001056708017349266,
       "policy_score": 1.5873015873015872,
       "composite_score": 33.05555555555556,
       "composite_score_smooth": 35.666666666666664

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22 23:43:28",
-  "generated_at_utc": "2026-12-22 23:43:28 UTC",
-  "generated_at_et": "2026-12-22 18:43 EST",
+  "generated_at": "2026-12-23 19:44:35",
+  "generated_at_utc": "2026-12-23 19:44:35 UTC",
+  "generated_at_et": "2026-12-23 14:44 EST",
   "snapshot": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "usdcny": "6.71",
     "usdcnh": "6.71",
     "pboc_fix": "N/A",
@@ -35,9 +35,9 @@
     "reg_residual_z": "N/A",
     "alpha_cny_dxy": "N/A",
     "expected_fix": "N/A",
-    "fixing_bias": "-0.00",
-    "fixing_bias_raw": "-0.00",
-    "bias_20d_mean": "-0.10",
+    "fixing_bias": "-0.01",
+    "fixing_bias_raw": "-0.01",
+    "bias_20d_mean": "-0.09",
     "defense_intensity": "0.11",
     "composite_score": "49"
   },
@@ -58,8 +58,8 @@
         [
           "Fixing bias (DXY-adj.)",
           "中间价偏离 (剔除 DXY)",
-          "-0 pips",
-          "neutral"
+          "-100 pips",
+          "defend"
         ],
         [
           "CNH funding stress",
@@ -71,13 +71,13 @@
         [
           "Onshore / Offshore basis",
           "在岸 / 离岸价差",
-          "+0.0039",
-          "neutral"
+          "+0.0055",
+          "weaken"
         ]
       ],
       "reading_en": "None of the three defence levers is active. PBOC is letting market dynamics run; the current spot level appears to be inside the policy tolerance band.",
       "reading_zh": "三条防御工具都没有出手。央行让市场自己跑，当前汇率水平在政策容忍区间之内。",
-      "bias_pctile": 86.30952380952381
+      "bias_pctile": 81.65680473372781
     }
   },
   "cross_checks": [
@@ -629,9 +629,11 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "verdict": [
+      "unknown",
       "unknown",
       "unknown",
       "unknown",
@@ -1677,9 +1679,11 @@
       0.0,
       0.0,
       0.0,
+      0.0,
       0.0
     ],
     "daily_pnl": [
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -2725,6 +2729,7 @@
       1.0,
       1.0,
       1.0,
+      1.0,
       1.0
     ],
     "benchmark": [
@@ -3248,6 +3253,7 @@
       0.003339238133034145,
       0.0015820085701738224,
       -0.0008642185046781697,
+      0.0,
       0.0,
       0.0
     ],
@@ -3773,6 +3779,7 @@
       0.9198947054892985,
       0.9190997154624592,
       0.9190997154624592,
+      0.9190997154624592,
       0.9190997154624592
     ],
     "stats": {
@@ -3783,7 +3790,7 @@
       "days_yes": 0,
       "days_marginal": 0,
       "days_no": 0,
-      "n_days": 522
+      "n_days": 523
     }
   },
   "flip_lines": [
@@ -3857,12 +3864,12 @@
     "cn_2y": 0.0,
     "us_2y": 1.0,
     "usdcny": 1.0,
-    "usdcnh": 0.322,
+    "usdcnh": 0.323,
     "pboc_fix": 0.0,
     "dxy": 1.0,
     "shibor_1y": 0.0,
     "us_1y": 1.0,
-    "usdcny_fwd_1y": 0.324,
+    "usdcny_fwd_1y": 0.325,
     "cnh_hibor_1y": 0.0,
     "cnh_hibor_3m": 0.0,
     "cnh_hibor_on": 0.0
@@ -27319,8 +27326,8 @@
       "cn_2y": null,
       "yield_spread": null,
       "usdcny": 6.7052001953125,
-      "usdcnh": 6.70911979675293,
-      "onoffshore_gap": 0.0039196014404296875,
+      "usdcnh": 6.7778000831604,
+      "onoffshore_gap": 0.07259988784790039,
       "dxy": 106.16000366210938,
       "dxy_ret": 0.0,
       "raw_carry": null,
@@ -27331,7 +27338,7 @@
       "carry_pct_rank_2y": null,
       "us_1y": 4.76,
       "cip_dev_pct": null,
-      "usdcny_fwd_1y": 6.4945,
+      "usdcny_fwd_1y": 6.5986,
       "forward_premium_pct": null,
       "hedged_carry_proxy": null,
       "hedged_carry_pct_rank": null,
@@ -27349,14 +27356,59 @@
       "mispricing_score": 50.0,
       "alpha_cny_dxy": null,
       "expected_fix": null,
-      "fixing_bias": -0.0039196014404296875,
-      "fixing_bias_raw": -0.0039196014404296875,
-      "bias_20d_mean": -0.09688599109649658,
-      "bias_60d_mean": -0.09705538749694824,
-      "defense_intensity": 0.10834533095359802,
-      "policy_score": 86.90476190476191,
-      "composite_score": 62.91666666666667,
-      "composite_score_smooth": 48.795908196963275
+      "fixing_bias": -0.07259988784790039,
+      "fixing_bias_raw": -0.07259988784790039,
+      "bias_20d_mean": -0.10032000541687011,
+      "bias_60d_mean": -0.09820005893707276,
+      "defense_intensity": 0.10851703166961671,
+      "policy_score": 36.30952380952381,
+      "composite_score": 45.20833333333333,
+      "composite_score_smooth": 45.2542415302966
+    },
+    {
+      "date": "2026-12-23",
+      "us_2y": 2.427000045776367,
+      "cn_2y": null,
+      "yield_spread": null,
+      "usdcny": 6.7052001953125,
+      "usdcnh": 6.710720062255859,
+      "onoffshore_gap": 0.005519866943359375,
+      "dxy": 106.16000366210938,
+      "dxy_ret": 0.0,
+      "raw_carry": null,
+      "carry_ma20": null,
+      "carry_ma60": null,
+      "carry_ma120": null,
+      "carry_pct_rank": null,
+      "carry_pct_rank_2y": null,
+      "us_1y": 4.76,
+      "cip_dev_pct": null,
+      "usdcny_fwd_1y": 6.4908,
+      "forward_premium_pct": null,
+      "hedged_carry_proxy": null,
+      "hedged_carry_pct_rank": null,
+      "hedged_carry_method": "",
+      "cip_fair_spot": null,
+      "cip_deviation": null,
+      "reg_predicted": null,
+      "reg_residual": null,
+      "reg_predicted_uni": null,
+      "reg_residual_uni": null,
+      "reg_beta_spread": null,
+      "reg_beta_dxy": null,
+      "reg_r2": null,
+      "reg_residual_z": null,
+      "mispricing_score": 50.0,
+      "alpha_cny_dxy": null,
+      "expected_fix": null,
+      "fixing_bias": -0.005519866943359375,
+      "fixing_bias_raw": -0.005519866943359375,
+      "bias_20d_mean": -0.09490599632263183,
+      "bias_60d_mean": -0.09704538981119791,
+      "defense_intensity": 0.10779082775115967,
+      "policy_score": 82.24852071005917,
+      "composite_score": 61.28698224852071,
+      "composite_score_smooth": 48.834808711708064
     }
   ],
   "methodology": {

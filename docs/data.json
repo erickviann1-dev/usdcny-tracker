@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25 23:20:44",
-  "generated_at_utc": "2026-12-25 23:20:44 UTC",
-  "generated_at_et": "2026-12-25 18:20 EST",
+  "generated_at": "2026-12-26 18:30:54",
+  "generated_at_utc": "2026-12-26 18:30:54 UTC",
+  "generated_at_et": "2026-12-26 13:30 EST",
   "snapshot": {
     "date": "2026-12-25",
     "usdcny": "6.71",
-    "usdcnh": "6.68",
+    "usdcnh": "6.78",
     "pboc_fix": "N/A",
     "us_2y": "2.43",
     "cn_2y": "N/A",
@@ -35,11 +35,11 @@
     "reg_residual_z": "N/A",
     "alpha_cny_dxy": "N/A",
     "expected_fix": "N/A",
-    "fixing_bias": "0.02",
-    "fixing_bias_raw": "0.02",
+    "fixing_bias": "-0.07",
+    "fixing_bias_raw": "-0.07",
     "bias_20d_mean": "-0.09",
     "defense_intensity": "0.11",
-    "composite_score": "50"
+    "composite_score": "45"
   },
   "decision": {
     "carry_verdict": {
@@ -58,8 +58,8 @@
         [
           "Fixing bias (DXY-adj.)",
           "中间价偏离 (剔除 DXY)",
-          "+200 pips",
-          "weaken"
+          "-700 pips",
+          "defend"
         ],
         [
           "CNH funding stress",
@@ -71,21 +71,21 @@
         [
           "Onshore / Offshore basis",
           "在岸 / 离岸价差",
-          "-0.0212",
-          "defend"
+          "+0.0726",
+          "weaken"
         ]
       ],
       "reading_en": "None of the three defence levers is active. PBOC is letting market dynamics run; the current spot level appears to be inside the policy tolerance band.",
       "reading_zh": "三条防御工具都没有出手。央行让市场自己跑，当前汇率水平在政策容忍区间之内。",
-      "bias_pctile": 98.83040935672514
+      "bias_pctile": 34.50292397660819
     }
   },
   "cross_checks": [
     {
       "name_en": "On/Off basis range",
       "name_zh": "在岸/离岸价差范围",
-      "status": "pass",
-      "detail": "|CNY − CNH| / CNY = 0.447% (typically < 1%; spike ⇒ liquidity event)"
+      "status": "warn",
+      "detail": "|CNY − CNH| / CNY = 1.043% (typically < 1%; spike ⇒ liquidity event)"
     },
     {
       "name_en": "DXY day-over-day move",
@@ -103,7 +103,7 @@
       "name_en": "Composite score bounds",
       "name_zh": "综合分数边界 [0,100]",
       "status": "pass",
-      "detail": "composite_score = 50.0 (must be 0–100)"
+      "detail": "composite_score = 45.0 (must be 0–100)"
     }
   ],
   "backtest": {
@@ -27319,8 +27319,8 @@
       "cn_2y": null,
       "yield_spread": null,
       "usdcny": 6.7052001953125,
-      "usdcnh": 6.6840500831604,
-      "onoffshore_gap": -0.02115011215209961,
+      "usdcnh": 6.7778000831604,
+      "onoffshore_gap": 0.07259988784790039,
       "dxy": 106.05999755859375,
       "dxy_ret": 0.0,
       "raw_carry": null,
@@ -27349,14 +27349,14 @@
       "mispricing_score": 50.0,
       "alpha_cny_dxy": null,
       "expected_fix": null,
-      "fixing_bias": 0.02115011215209961,
-      "fixing_bias_raw": 0.02115011215209961,
-      "bias_20d_mean": -0.08945248126983643,
-      "bias_60d_mean": -0.09657755692799887,
-      "defense_intensity": 0.106295645236969,
-      "policy_score": 99.41520467836257,
-      "composite_score": 67.2953216374269,
-      "composite_score_smooth": 49.63693759244172
+      "fixing_bias": -0.07259988784790039,
+      "fixing_bias_raw": -0.07259988784790039,
+      "bias_20d_mean": -0.09413998126983643,
+      "bias_60d_mean": -0.09814005692799886,
+      "defense_intensity": 0.106530020236969,
+      "policy_score": 36.54970760233918,
+      "composite_score": 45.292397660818715,
+      "composite_score_smooth": 45.236352797120084
     }
   ],
   "methodology": {

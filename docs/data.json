@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29 00:00:10",
-  "generated_at_utc": "2026-12-29 00:00:10 UTC",
-  "generated_at_et": "2026-12-28 19:00 EST",
+  "generated_at": "2026-12-29 01:41:16",
+  "generated_at_utc": "2026-12-29 01:41:16 UTC",
+  "generated_at_et": "2026-12-28 20:41 EST",
   "snapshot": {
     "date": "2026-12-29",
     "usdcny": "6.71",
@@ -9,7 +9,7 @@
     "pboc_fix": "N/A",
     "us_2y": "2.43",
     "cn_2y": "N/A",
-    "dxy": "106.42",
+    "dxy": "106.37",
     "raw_carry": "N/A",
     "carry_pct_rank": "N/A",
     "carry_pct_rank_2y": "N/A",
@@ -35,11 +35,11 @@
     "reg_residual_z": "N/A",
     "alpha_cny_dxy": "N/A",
     "expected_fix": "N/A",
-    "fixing_bias": "0.02",
-    "fixing_bias_raw": "0.02",
+    "fixing_bias": "0.03",
+    "fixing_bias_raw": "0.03",
     "bias_20d_mean": "-0.00",
     "defense_intensity": "0.00",
-    "composite_score": "61"
+    "composite_score": "62"
   },
   "decision": {
     "carry_verdict": {
@@ -58,7 +58,7 @@
         [
           "Fixing bias (DXY-adj.)",
           "中间价偏离 (剔除 DXY)",
-          "+200 pips",
+          "+300 pips",
           "weaken"
         ],
         [
@@ -71,13 +71,13 @@
         [
           "Onshore / Offshore basis",
           "在岸 / 离岸价差",
-          "-0.0235",
+          "-0.0290",
           "defend"
         ]
       ],
       "reading_en": "None of the three defence levers is active. PBOC is letting market dynamics run; the current spot level appears to be inside the policy tolerance band.",
       "reading_zh": "三条防御工具都没有出手。央行让市场自己跑，当前汇率水平在政策容忍区间之内。",
-      "bias_pctile": 95.23809523809523
+      "bias_pctile": 98.80952380952381
     }
   },
   "cross_checks": [
@@ -103,7 +103,7 @@
       "name_en": "Composite score bounds",
       "name_zh": "综合分数边界 [0,100]",
       "status": "pass",
-      "detail": "composite_score = 61.0 (must be 0–100)"
+      "detail": "composite_score = 62.0 (must be 0–100)"
     }
   ],
   "backtest": {
@@ -27276,8 +27276,8 @@
       "usdcny": 6.7052001953125,
       "usdcnh": 6.6824,
       "onoffshore_gap": -0.02280019531249966,
-      "dxy": 106.4219970703125,
-      "dxy_ret": 0.0034131578356746406,
+      "dxy": 106.36699676513672,
+      "dxy_ret": 0.0028945805544957626,
       "raw_carry": null,
       "carry_ma20": null,
       "carry_ma60": null,
@@ -27319,9 +27319,9 @@
       "cn_2y": null,
       "yield_spread": null,
       "usdcny": 6.7052001953125,
-      "usdcnh": 6.6817,
-      "onoffshore_gap": -0.023500195312499805,
-      "dxy": 106.4219970703125,
+      "usdcnh": 6.6762,
+      "onoffshore_gap": -0.02900019531250031,
+      "dxy": 106.36699676513672,
       "dxy_ret": 0.0,
       "raw_carry": null,
       "carry_ma20": null,
@@ -27349,14 +27349,14 @@
       "mispricing_score": 50.0,
       "alpha_cny_dxy": null,
       "expected_fix": null,
-      "fixing_bias": 0.023500195312499805,
-      "fixing_bias_raw": 0.023500195312499805,
-      "bias_20d_mean": -0.001374882011413714,
-      "bias_60d_mean": 0.001046692797342915,
-      "defense_intensity": 0.0026274305229188077,
-      "policy_score": 95.63492063492063,
-      "composite_score": 65.97222222222223,
-      "composite_score_smooth": 61.416666666666664
+      "fixing_bias": 0.02900019531250031,
+      "fixing_bias_raw": 0.02900019531250031,
+      "bias_20d_mean": -0.0010998820114136887,
+      "bias_60d_mean": 0.00113835946400959,
+      "defense_intensity": 0.0026136805229188065,
+      "policy_score": 99.20634920634922,
+      "composite_score": 67.22222222222223,
+      "composite_score_smooth": 61.666666666666664
     }
   ],
   "methodology": {

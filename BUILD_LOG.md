@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-30 23:27:57
+- **Data date:** 2026-12-30
+- **Rows:** 523 · **Payload:** 748 KB
+- **Composite Score:** 50/100
+- **USD/CNY:** 6.71 · **Raw Carry:** N/A% · **Fixing Bias:** 500 pips
+- **Coverage:** cn_2y ❌0% · us_2y ✅100% · usdcny ✅100% · usdcnh ⚠️33% · pboc_fix ❌0% · dxy ✅100% · shibor_1y ❌0% · us_1y ✅100% · usdcny_fwd_1y ⚠️33% · cnh_hibor_1y ❌0% · cnh_hibor_3m ❌0% · cnh_hibor_on ❌0%
+---
+
 ## 2026-12-30 20:58:33
 - **Data date:** 2026-12-30
 - **Rows:** 523 · **Payload:** 748 KB

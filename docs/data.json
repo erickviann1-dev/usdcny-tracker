@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-30 00:13:37",
-  "generated_at_utc": "2026-12-30 00:13:37 UTC",
-  "generated_at_et": "2026-12-29 19:13 EST",
+  "generated_at": "2026-12-30 20:28:38",
+  "generated_at_utc": "2026-12-30 20:28:38 UTC",
+  "generated_at_et": "2026-12-30 15:28 EST",
   "snapshot": {
     "date": "2026-12-30",
     "usdcny": "6.71",
-    "usdcnh": "6.67",
+    "usdcnh": "6.66",
     "pboc_fix": "N/A",
     "us_2y": "2.45",
     "cn_2y": "N/A",
-    "dxy": "106.77",
+    "dxy": "106.81",
     "raw_carry": "N/A",
     "carry_pct_rank": "N/A",
     "carry_pct_rank_2y": "N/A",
     "shibor_1y": "N/A",
     "us_1y": "4.75",
     "mm_spread": "N/A",
-    "usdcny_fwd_1y": "6.46",
+    "usdcny_fwd_1y": "6.45",
     "hedged_carry_proxy": "N/A",
     "hedged_carry_pct_rank": "N/A",
     "hedged_carry_method": "",
@@ -39,7 +39,7 @@
     "fixing_bias_raw": "0.04",
     "bias_20d_mean": "0.00",
     "defense_intensity": "0.00",
-    "composite_score": "67"
+    "composite_score": "66"
   },
   "decision": {
     "carry_verdict": {
@@ -71,7 +71,7 @@
         [
           "Onshore / Offshore basis",
           "在岸 / 离岸价差",
-          "-0.0354",
+          "-0.0433",
           "defend"
         ]
       ],
@@ -85,7 +85,7 @@
       "name_en": "On/Off basis range",
       "name_zh": "在岸/离岸价差范围",
       "status": "pass",
-      "detail": "|CNY − CNH| / CNY = 0.596% (typically < 1%; spike ⇒ liquidity event)"
+      "detail": "|CNY − CNH| / CNY = 0.745% (typically < 1%; spike ⇒ liquidity event)"
     },
     {
       "name_en": "DXY day-over-day move",
@@ -103,7 +103,7 @@
       "name_en": "Composite score bounds",
       "name_zh": "综合分数边界 [0,100]",
       "status": "pass",
-      "detail": "composite_score = 67.0 (must be 0–100)"
+      "detail": "composite_score = 66.0 (must be 0–100)"
     }
   ],
   "backtest": {
@@ -3809,7 +3809,7 @@
     },
     {
       "input": "usdcny_fwd_1y",
-      "today": 6.46,
+      "today": 6.45,
       "flip_to_yes": null,
       "flip_to_no": null,
       "dist_yes_pct": null,
@@ -27326,10 +27326,10 @@
       "cn_2y": null,
       "yield_spread": null,
       "usdcny": 6.7052001953125,
-      "usdcnh": 6.6717,
-      "onoffshore_gap": -0.03350019531249959,
-      "dxy": 106.77200317382812,
-      "dxy_ret": 0.0034962560396085696,
+      "usdcnh": 6.6824,
+      "onoffshore_gap": -0.02280019531249966,
+      "dxy": 106.80999755859375,
+      "dxy_ret": 0.00385334611687127,
       "raw_carry": null,
       "carry_ma20": null,
       "carry_ma60": null,
@@ -27338,7 +27338,7 @@
       "carry_pct_rank_2y": null,
       "us_1y": 4.75,
       "cip_dev_pct": null,
-      "usdcny_fwd_1y": 6.4573,
+      "usdcny_fwd_1y": 6.5986,
       "forward_premium_pct": null,
       "hedged_carry_proxy": null,
       "hedged_carry_pct_rank": null,
@@ -27356,14 +27356,14 @@
       "mispricing_score": 50.0,
       "alpha_cny_dxy": null,
       "expected_fix": null,
-      "fixing_bias": 0.03350019531249959,
-      "fixing_bias_raw": 0.03350019531249959,
-      "bias_20d_mean": -0.0008748820114137246,
-      "bias_60d_mean": 0.001213359464009578,
-      "defense_intensity": 0.0026024305229188083,
-      "policy_score": 99.60317460317461,
-      "composite_score": 67.36111111111111,
-      "composite_score_smooth": 61.694444444444436
+      "fixing_bias": 0.02280019531249966,
+      "fixing_bias_raw": 0.02280019531249966,
+      "bias_20d_mean": -0.0014098820114137212,
+      "bias_60d_mean": 0.0010350261306762457,
+      "defense_intensity": 0.002629180522918808,
+      "policy_score": 94.24603174603175,
+      "composite_score": 65.48611111111111,
+      "composite_score_smooth": 61.319444444444436
     },
     {
       "date": "2026-12-30",
@@ -27371,9 +27371,9 @@
       "cn_2y": null,
       "yield_spread": null,
       "usdcny": 6.7052001953125,
-      "usdcnh": 6.6698,
-      "onoffshore_gap": -0.035400195312499605,
-      "dxy": 106.77200317382812,
+      "usdcnh": 6.6619,
+      "onoffshore_gap": -0.043300195312499845,
+      "dxy": 106.80999755859375,
       "dxy_ret": 0.0,
       "raw_carry": null,
       "carry_ma20": null,
@@ -27383,7 +27383,7 @@
       "carry_pct_rank_2y": null,
       "us_1y": 4.75,
       "cip_dev_pct": null,
-      "usdcny_fwd_1y": 6.4573,
+      "usdcny_fwd_1y": 6.4478,
       "forward_premium_pct": null,
       "hedged_carry_proxy": null,
       "hedged_carry_pct_rank": null,
@@ -27401,14 +27401,14 @@
       "mispricing_score": 50.0,
       "alpha_cny_dxy": null,
       "expected_fix": null,
-      "fixing_bias": 0.035400195312499605,
-      "fixing_bias_raw": 0.035400195312499605,
-      "bias_20d_mean": 0.0009051258850095945,
-      "bias_60d_mean": 0.00177169274648028,
-      "defense_intensity": 0.0025821765518189645,
+      "fixing_bias": 0.043300195312499845,
+      "fixing_bias_raw": 0.043300195312499845,
+      "bias_20d_mean": 0.0007651258850096098,
+      "bias_60d_mean": 0.0017250260798136186,
+      "defense_intensity": 0.0026159265518189635,
       "policy_score": 99.60317460317461,
       "composite_score": 67.36111111111111,
-      "composite_score_smooth": 66.52777777777777
+      "composite_score_smooth": 66.15277777777777
     }
   ],
   "methodology": {
